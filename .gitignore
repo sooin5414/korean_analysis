@@ -1,0 +1,42 @@
+# Environment
+.env
+.env.*
+
+# Model weights
+model_3_to_1/
+klue_roberta_ce_listwise_llrd/
+supar_morph_dp/model.pth
+*.safetensors
+*.pth
+*.gguf
+
+# Data (large files)
+gloss_dict.pkl
+gloss_emb_cache.pkl
+le_joint.pkl
+gloss_dictionary/
+한국어-영어 번역(병렬) 말뭉치/
+문장분석 정답 데이터_1209.xlsx
+supar_morph_dp/*.conllu
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# IDE / Tools
+.vscode/
+.idea/
+.claude.json
+.mcp.json
+.serena/
+
+# Logs
+*.log
+nohup.out
+streamlit.pid
+
+# OS
+.DS_Store
+Thumbs.db
